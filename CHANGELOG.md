@@ -2,6 +2,11 @@
 
 전자신문 Agent-Ready Data 웨비나 2027(12/15) 큐빅 세션 후속 페이지. v1.8까지는 cubig-ax-talk-decks 저장소의 /etnews-webinar/ 폴더에 있었다.
 
+## v3.0 (2026-12-14) 샘플 링크를 모델 레디 샘플로
+
+- "Syntitan 샘플 직접 해보기" 도착 주소 : syntitan.ai/home → syntitan.ai/model-ready/new?kind=sample. 방송에서 보여 준 통신 가입자 이탈 사례가 미리 채워진 화면이고, 로그인하지 않은 브라우저에서 열리는 것을 확인(12/14). "진단 시작" 뒤 로그인 요구 여부는 미확인
+- UTM content 값은 그대로(page-sample / page-sample-chat)
+
 ## v2.9 (2026-12-14) 말투 검수 반영
 
 - 첫 화면 : "오늘 보신 과정은 여러분 업무로도 해 보실 수 있습니다" → "오늘 보신 내용은 실제 업무에도 적용해 보실 수 있습니다"
