@@ -2,6 +2,10 @@
 
 전자신문 Agent-Ready Data 웨비나 2027(12/15) 큐빅 세션 후속 페이지. v1.8까지는 cubig-ax-talk-decks 저장소의 /etnews-webinar/ 폴더에 있었다.
 
+## v2.3 (2026-12-14) 소개서 기본 펼침
+
+- Syntitan 소개서 칸을 처음부터 펼친 상태로 보여 줌. 접는 줄 이름 "Syntitan 소개서 펼쳐 보기" → "Syntitan 소개서"
+
 ## v2.2 (2026-12-14) 인터뷰 칸 바로 가기
 
 - 인터뷰 칸에 #interview 표시를 달아 방송 채팅 링크(?from=chat#interview)로 바로 내려가게 함
