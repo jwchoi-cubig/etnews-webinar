@@ -2,6 +2,10 @@
 
 전자신문 Agent-Ready Data 웨비나 2027(12/15) 큐빅 세션 후속 페이지. v1.8까지는 cubig-ax-talk-decks 저장소의 /etnews-webinar/ 폴더에 있었다.
 
+## v2.4 (2026-12-14) 탭 제목
+
+- 탭 제목 "우리 업무 한 건 검토하기 | CUBIG 전자신문 웨비나" → "CUBIG(큐빅) · 전자신문 Agent-Ready Data 웨비나 2027"(cubig.ai/ko 탭 제목 형식)
+
 ## v2.3 (2026-12-14) 소개서 기본 펼침
 
 - Syntitan 소개서 칸을 처음부터 펼친 상태로 보여 줌. 접는 줄 이름 "Syntitan 소개서 펼쳐 보기" → "Syntitan 소개서"
