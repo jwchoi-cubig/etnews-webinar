@@ -2,6 +2,10 @@
 
 전자신문 Agent-Ready Data 웨비나 2027(12/15) 큐빅 세션 후속 페이지. v1.8까지는 cubig-ax-talk-decks 저장소의 /etnews-webinar/ 폴더에 있었다.
 
+## v2.6 (2026-12-14) Syntitan 카드 디자인
+
+- "Syntitan 자세히 알아보기" 칸을 인터뷰 카드와 같은 두 칸 카드로 : 왼쪽은 Syntitan 로고와 도착 페이지(cubig.ai/ko/syntitan) 첫 화면 문장 "AI 업무에 맞게 데이터를 보완하고, 같은 조건에서 결과를 비교합니다.", 오른쪽은 안내와 검정 버튼. 왼쪽 그림도 같은 링크
+
 ## v2.5 (2026-12-14) Syntitan 자세히 알아보기 칸
 
 - 검토 요청 칸 바로 아래에 "아직 업무 한 건이 정해지지 않았다면 / Syntitan이 무엇을 하는지 먼저 살펴보세요" 칸과 cubig.ai/ko/syntitan 버튼(UTM content page-syntitan, 채팅 유입은 page-syntitan-chat)

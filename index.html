@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="version" content="v2.5">
+<meta name="version" content="v2.6">
 <title>CUBIG(큐빅) · 전자신문 Agent-Ready Data 웨비나 2027</title>
 <meta property="og:title" content="전자신문 Agent-Ready Data 웨비나 2027 · 큐빅 세션">
 <meta property="og:description" content="지금 AI에 맡기고 싶거나 고객사에 구축 중인 업무 한 건이 있으신가요?">
@@ -12,7 +12,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* v2.5 (2026-12-14) 검토 요청 아래에 "Syntitan 자세히 알아보기" 칸(cubig.ai/ko/syntitan, UTM page-syntitan / page-syntitan-chat). 아직 업무가 정해지지 않은 사람의 다음 걸음.
+/* v2.6 (2026-12-14) Syntitan 자세히 알아보기를 인터뷰 카드와 같은 두 칸 카드로 : 왼쪽은 도착 페이지 첫 화면 문장과 로고, 오른쪽은 안내와 버튼.
+   v2.5 (2026-12-14) 검토 요청 아래에 "Syntitan 자세히 알아보기" 칸(cubig.ai/ko/syntitan, UTM page-syntitan / page-syntitan-chat). 아직 업무가 정해지지 않은 사람의 다음 걸음.
    v2.4 (2026-12-14) 탭 제목을 cubig.ai/ko 형식("CUBIG(큐빅) · …")으로.
    v2.3 (2026-12-14) 소개서 칸을 처음부터 펼친 상태로, 접는 줄 이름은 "Syntitan 소개서".
    v2.2 (2026-12-14) 인터뷰 칸에 id="interview" : 방송 채팅에서 #interview로 바로 이동.
@@ -262,6 +263,14 @@ h1 mark { background: none; color: var(--purple-ink); }
 .recap-t { margin: 0; font-size: 16px; line-height: 1.7; color: #2b2740; }
 .guide .pc { font-size: 13px; color: var(--sub); margin-left: 6px; }
 @media (max-width: 720px) { .recap { grid-template-columns: 1fr; padding: 18px; } }
+/* v2.6 Syntitan 자세히 알아보기 카드 : 도착 페이지(cubig.ai/ko/syntitan) 첫 화면 문장을 그대로 옮겨 이어짐을 보여 줌 */
+.learn-vis { display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 34px 32px; text-decoration: none; color: var(--fg);
+  background: radial-gradient(120% 90% at 85% 10%, #e9e3fb 0%, rgba(233,227,251,0) 60%), linear-gradient(160deg, #faf9fe 0%, var(--purple-soft) 100%); min-height: 240px; }
+.learn-logo { width: 132px; height: auto; display: block; }
+.learn-h { font-size: clamp(20px, 2.4vw, 25px); font-weight: 700; line-height: 1.45; letter-spacing: -.02em; }
+.learn-h em { font-style: normal; color: var(--purple-ink); }
+.learn-s { font-size: 13px; color: var(--sub); }
+.learn-vis:hover .learn-h { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 /* v1.6, v1.7 */
 .steps .num .nl { display: block; font-size: 14px; font-weight: 600; color: var(--fg); margin-bottom: 1px; }
 .steps .num + .num { margin-top: 6px; }
@@ -352,12 +361,19 @@ h1 mark { background: none; color: var(--purple-ink); }
     <span class="copied" id="copied-ask" aria-live="polite"></span>
   </section>
 
-  <section class="sec learn" id="learn" aria-labelledby="learn-t">
-    <span class="sec-k">아직 업무 한 건이 정해지지 않았다면</span>
-    <h2 class="sec-t" id="learn-t">Syntitan이 무엇을 하는지 먼저 살펴보세요</h2>
-    <p class="sec-p">오늘 보신 과정이 어떤 업무에 쓰이는지, 데이터를 어떻게 보완하고 결과를 어떤 기준으로 확인하는지 Syntitan 소개 페이지에서 자세히 보실 수 있습니다.</p>
-    <div class="acts">
-      <a class="ghost" href="https://cubig.ai/ko/syntitan/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=page-syntitan" data-chat="https://cubig.ai/ko/syntitan/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=page-syntitan-chat" target="_blank" rel="noopener">Syntitan 자세히 알아보기 ↗</a>
+  <section class="press learn" id="learn" aria-labelledby="learn-t">
+    <a class="learn-vis" href="https://cubig.ai/ko/syntitan/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=page-syntitan" data-chat="https://cubig.ai/ko/syntitan/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=page-syntitan-chat" target="_blank" rel="noopener" aria-label="Syntitan 소개 페이지 열기">
+      <img class="learn-logo" src="syntitan-logo.svg" alt="Syntitan">
+      <span class="learn-h">AI 업무에 맞게 데이터를 보완하고,<br><em>같은 조건</em>에서 결과를 비교합니다.</span>
+      <span class="learn-s">cubig.ai/ko/syntitan</span>
+    </a>
+    <div class="press-txt">
+      <span class="sec-k">아직 업무 한 건이 정해지지 않았다면</span>
+      <h2 class="press-t" id="learn-t">Syntitan이 무엇을 하는지<br>먼저 살펴보세요</h2>
+      <p class="sec-p">오늘 보신 과정이 어떤 업무에 쓰이는지, 데이터를 어떻게 보완하고 결과를 어떤 기준으로 확인하는지 Syntitan 소개 페이지에서 자세히 보실 수 있습니다.</p>
+      <div class="acts">
+        <a class="cta" href="https://cubig.ai/ko/syntitan/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=page-syntitan" data-chat="https://cubig.ai/ko/syntitan/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=page-syntitan-chat" target="_blank" rel="noopener">Syntitan 자세히 알아보기 ↗</a>
+      </div>
     </div>
   </section>
 
