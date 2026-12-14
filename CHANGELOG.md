@@ -5,7 +5,7 @@
 ## v1.9 (2026-12-14) 전용 저장소로 분리
 
 - 공개 주소를 jwchoi-cubig.github.io/etnews-webinar/ 로 옮김. 옛 주소(cubig-ax-talk-decks/etnews-webinar/)는 덱 19장 QR과 방송 채팅 링크가 가리키므로 지우지 않고, 쿼리(?from=chat)와 해시(#request)를 그대로 붙여 새 주소로 넘기는 안내 페이지로 둠
-- 소개서 PDF를 이 저장소 pdf/syntitan.pdf로 함께 옮김(링크 ../pdf/ → pdf/)
+- 소개서 PDF(pdf/syntitan.pdf)와 소개서 장 이미지(syntitan/)를 이 저장소로 함께 옮기고 링크를 ../ 없이 고침
 - 내용은 v1.8 흐름 재구성판 그대로
 
 ## v1.8 (2026-12-11) 흐름을 다시 짬 : 감사 → 오늘 본 사례 → 우리 업무로

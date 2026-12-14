@@ -486,8 +486,8 @@ if (FORM_ID) {
 
 // Syntitan 소개서 뷰어
 const DECK = { id: "syntitan", name: "Syntitan", pages: 9 };
-const src = n => `../${DECK.id}/${String(n).padStart(2, "0")}.webp`;
-const thumb = n => `../${DECK.id}/thumb/${String(n).padStart(2, "0")}.webp`;
+const src = n => `${DECK.id}/${String(n).padStart(2, "0")}.webp`;
+const thumb = n => `${DECK.id}/thumb/${String(n).padStart(2, "0")}.webp`;
 let page = 1;
 for (let n = 1; n <= DECK.pages; n++) {
   const b = document.createElement("button");
