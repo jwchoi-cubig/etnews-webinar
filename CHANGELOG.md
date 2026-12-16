@@ -2,6 +2,11 @@
 
 전자신문 Agent-Ready Data 웨비나 2027(12/15) 큐빅 세션 후속 페이지. v1.8까지는 cubig-ax-talk-decks 저장소의 /etnews-webinar/ 폴더에 있었다.
 
+## v3.2 (2026-12-16) 회사 도메인으로 자동 이동
+
+- 이 주소로 온 방문을 events.cubig.ai 후속 페이지로 넘김(utm_content deck-qr, ?from=chat은 deck-chat)
+- 넘기는 페이지라 GA4 코드는 뺌. 본문은 자동 이동이 안 될 때를 위해 남김
+
 ## v3.1 (2026-12-16) GA4 측정 코드 추가
 
 - events.cubig.ai 후속 페이지와 같은 GA4 속성(G-8MRD9BZ1VJ) 코드를 head에 넣음. 자동화 브라우저는 전송하지 않음

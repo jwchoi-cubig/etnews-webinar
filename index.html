@@ -4,24 +4,22 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="version" content="v3.1">
+<meta name="version" content="v3.2">
 <title>CUBIG(큐빅) · 전자신문 Agent-Ready Data 웨비나 2027</title>
 <meta property="og:title" content="전자신문 Agent-Ready Data 웨비나 2027 · 큐빅 세션">
 <meta property="og:description" content="지금 AI에 맡기고 싶거나 고객사에 구축 중인 업무 한 건이 있으신가요?">
-<!-- 추적 코드 (GA4, 마케팅팀 관리 — 직접 수정·삭제하지 마세요) -->
 <script>
-if (navigator.webdriver) window['ga-disable-G-8MRD9BZ1VJ'] = true; // 자동화 브라우저(크롤러·테스트 도구)는 GA4로 보내지 않음
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-8MRD9BZ1VJ');
+/* v3.2 (2026-12-16) 이 주소로 들어온 방문(덱 19장 QR·채팅 링크)을 회사 도메인 후속 페이지(events.cubig.ai)로 넘긴다. 내용은 같은 페이지. QR은 deck-qr, ?from=chat은 deck-chat으로 구분. */
+(function(){var c=new URLSearchParams(location.search).get("from")==="chat"?"deck-chat":"deck-qr";location.replace("https://events.cubig.ai/ko/agent-ready-data-webinar-2026/follow-up/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content="+c+location.hash);})();
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8MRD9BZ1VJ"></script>
+<meta http-equiv="refresh" content="0; url=https://events.cubig.ai/ko/agent-ready-data-webinar-2026/follow-up/?utm_source=etnews&utm_medium=referral&utm_campaign=etnews-agent-ready-data-webinar&utm_content=deck-qr">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* v3.1 (2026-12-16) GA4 측정 코드(G-8MRD9BZ1VJ, events.cubig.ai 후속 페이지와 같은 속성) 추가. 덱 19장 QR·발표 PDF로 들어온 방문을 세기 위함.
+/* v3.2 (2026-12-16) 회사 도메인 후속 페이지(events.cubig.ai)로 자동 이동. 넘기는 페이지라 GA4는 뺌(도착 페이지에서 셈).
+   v3.1 (2026-12-16) GA4 측정 코드(G-8MRD9BZ1VJ, events.cubig.ai 후속 페이지와 같은 속성) 추가. 덱 19장 QR·발표 PDF로 들어온 방문을 세기 위함.
    v3.0 (2026-12-14) "Syntitan 샘플 직접 해보기" 도착 주소를 syntitan.ai/home → syntitan.ai/model-ready/new?kind=sample (방송 사례인 통신 가입자 이탈 샘플이 채워진 모델 레디 화면, 로그인 없이 열림 확인).
    v2.9 (2026-12-14) 말투 검수 10건 반영(첫 화면 문장, 사례 해설 두 문장, 주석, 적을 것 둘째 줄, Syntitan 카드 제목, 다섯 문항 ③④⑤, 마지막 질문). 제품 소개 표기 "AI-ready data platform"은 유지.
    v2.8 (2026-12-14) 검토 요청 안내에서 "원본 파일은 보내지 않으셔도 됩니다" 삭제(첫 화면 버튼 아래에 같은 말이 있음).
